@@ -3,7 +3,7 @@ import string
 szoveg = ''
 
 try:
-    with open ("F3//input.txt", "r", encoding="utf-8") as file:
+    with open ("input.txt", "r", encoding="utf-8") as file:
         szoveg = file.read()
         
 except IOError as hiba:

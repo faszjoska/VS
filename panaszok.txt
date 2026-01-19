@@ -1,0 +1,24 @@
+Név: fg
+Elérhetőség: fbx
+Panasz: fbx
+----------------------------------------
+Azonosító: EKOXHERO
+Név: Teszt Elek
+Elérhetőség: tesztelek@gmail.com
+Panasz: Teszt5
+----------------------------------------
+Azonosító: uY534afz
+Név: Teszt Elek
+Elérhetőség: tesztelek@gmail.com
+Panasz: Teszt5
+----------------------------------------
+Azonosító: OlKBko72
+Név: Teszt Elek
+Elérhetőség: tesztelek@vizsga.lan
+Panasz: Teszt6
+----------------------------------------
+Azonosító: MKhBm00N
+Név: Teszt Elek7
+Elérhetőség: tesztelek@vizsga.hu
+Panasz: Teszt7
+----------------------------------------
